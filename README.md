@@ -1,42 +1,52 @@
-# Mohammad Sabbir Hossain — Personal Portfolio + CMS
+# Sabbir Portfolio — GitHub Pages + GitHub-only CMS
 
-A static GitHub Pages portfolio with a browser-based JSON CMS. The visual theme remains defined in `assets/site.css`; content is data-driven and stored in `content/`.
+This repository is the single source of truth for the public portfolio and its browser-based CMS. Hosting, source control, content publishing and deployment all run through GitHub. No Cloudflare account, Pages project, Worker, or external hosting service is required.
 
-## Repository setup
+## Production configuration
 
-Use the repository named `mohammadsabbir-hub.github.io`. Upload the contents of this project folder to the repository root.
+- Repository: `mohammadsabbir-hub/mohammadsabbir-hub.github.io`
+- Production branch: `main`
+- Custom domain: `sabbir.dpdns.org`
+- Hosting: GitHub Pages
+- Build/deployment: GitHub Actions (`.github/workflows/pages.yml`)
+- Build command: `npm run build`
+- Artifact directory: `dist`
+- CMS: `/admin/`
 
-## GitHub Pages deployment
+## One-time GitHub Pages setup
 
-1. Open **Settings → Pages**.
+1. Open repository **Settings → Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
-3. Push the repository to the `main` branch. `.github/workflows/deploy.yml` runs `scripts/build.mjs` and deploys the generated `dist/` directory.
-4. Every push to `main`, including CMS JSON changes, triggers a build and deployment. The workflow can also be started manually from the Actions tab.
+3. Keep the custom domain set to `sabbir.dpdns.org`.
+4. Ensure **Enforce HTTPS** is enabled when GitHub makes it available.
+5. Confirm the `CNAME` file remains in the repository root.
 
-## CMS
+The DNS zone should continue to be managed at DigitalPlat. For the apex domain, use GitHub Pages A records; for `www`, use a CNAME to `mohammadsabbir-hub.github.io`. GitHub Pages can automatically redirect the `www` variant to the configured apex domain when both DNS variants are correctly configured.
 
-Open `https://mohammadsabbir-hub.github.io/admin/` after deployment.
+## Deployment workflow
 
-- **Homepage content:** edit the profile, hero, about, experience, projects, skills, education, contact, section labels and footer.
-- **Header & footer navigation:** manage links centrally in `content/navigation.json`.
-- **Page manager:** create, edit and delete slug-based pages. Pages use structured content blocks and share the site's global theme.
-- **Global theme:** update the existing CSS design tokens without editing CSS.
-- **Drafts:** saved in this browser. Export creates a JSON backup.
-- **Publishing:** enter a fine-grained GitHub personal access token restricted to this repository, with **Contents: Read and write** permission. The token is held in memory only and cleared after publishing. It is never saved in local storage or committed.
-- **Profile photo:** JPG, PNG or WebP up to 5 MB can be uploaded through the CMS.
+Every push to `main` runs the GitHub Actions workflow. It validates the content, generates the homepage and static custom-page routes, then deploys `dist` to GitHub Pages. The workflow can also be started manually from the repository's Actions tab.
 
-## Content architecture
+## CMS publishing
 
-- `content/home.json` — homepage content, labels, metadata, section visibility and theme values.
-- `content/navigation.json` — global header, footer and CTA links.
-- `content/pages/index.json` — manifest of published custom pages.
-- `content/pages/<slug>.json` — content blocks and metadata for each custom page.
-- `content/site.json` — retained legacy source for backwards compatibility and fallback.
+Open `https://sabbir.dpdns.org/admin/`. The CMS reads the JSON content files from this repository. To publish, create a fine-grained personal access token for this repository with **Contents: Read and write** permission. Enter it in the CMS only when publishing. The CMS creates one commit on `main`; that commit triggers the GitHub Pages workflow. The token is cleared from the form after publishing and is not stored in the repository.
 
-Custom pages support `hero`, `text`, `featureGrid`, `testimonials` and `cta` blocks. They use the same site stylesheet, header, footer and theme tokens. The build script creates `/<slug>/index.html` for each page in the manifest. Deleting a page removes its JSON source and it is omitted from the next generated Pages artifact.
+The CMS supports local drafts, preview, content export, page management, and profile-image updates. A local draft remains in that browser until published.
 
-## Security and compatibility
+## Local build verification
 
-This is a no-backend static CMS. GitHub is the publishing destination; GitHub Actions builds static files for GitHub Pages. Do not paste a token into repository files or share it. Revoke exposed tokens in GitHub settings. The CMS requires a browser with JavaScript and network access to GitHub's API.
+Requires Node.js 20 or later:
 
-The original homepage content and theme values are retained. The renderer now reads content from `home.json`; `site.json` remains available as a legacy fallback. Existing sections and project data have been migrated without changing their wording or design tokens.
+```bash
+npm run build
+```
+
+The generated static site is written to `dist/`. Do not manually edit generated files in `dist`; edit the source files and content JSON instead.
+
+## Important safeguards
+
+- Keep `CNAME` in the repository root.
+- Do not add Cloudflare `_headers` or `_redirects` files; GitHub Pages does not use them.
+- Do not configure Cloudflare Pages as a deployment target.
+- Do not commit personal access tokens or other secrets.
+- Keep the custom domain configured on this repository only.
