@@ -26,3 +26,14 @@ Operational notes:
 - The visual editor previews HTML/CSS with project scripts disabled, edits the selected page DOM and saves it back to `index.html`; complex app state and script-generated DOM should be reviewed in Advanced Source mode before publishing.
 - Live project JavaScript runs in an opaque-origin sandbox without `allow-same-origin`, preventing it from reading the parent portfolio/CMS. As a security trade-off, APIs that require same-origin cookies or localStorage may not work inside uploaded projects.
 - Project source files are available under `/projects/<slug>/`; use relative asset paths rather than root-absolute paths such as `/assets/app.css` inside uploaded sites.
+
+
+## December 2026 — CMS device media uploads (v2.3)
+
+- Added direct device image upload controls to image-like fields in the Main Portfolio Editor, including project-card images. Existing external image URL fields remain available.
+- Uploaded main-portfolio media is queued in IndexedDB and committed to `assets/cms-media/` in the same GitHub publishing commit as the content JSON. The saved content uses a repository-relative site path.
+- Added device image upload to the Universal Project Editor visual inspector. After selecting an image/media element in the preview, an image can be added under that project's `assets/cms-media/` folder and assigned to the selected element.
+- Universal Project Editor media is saved with the project's file draft and published under `projects/<slug>/assets/cms-media/`, separate from main portfolio media.
+- Accepted formats: JPG, PNG, WebP, GIF and AVIF. Maximum 8 MB per image.
+- Bumped CMS cache version to 3.4 and displayed version to 2.3.
+- Validation performed: JavaScript syntax check and production build. Device/browser GitHub publishing still requires live acceptance testing with a GitHub token that has Contents read/write permission.
