@@ -3,12 +3,27 @@
     {
       "slug": "hypesignal-intelligence",
       "title": "HypeSIGNAL Intelligence",
-      "description": "",
+      "description": "An independent trading intelligence web application, published as a standalone project within the Sabbir Portfolio ecosystem.",
       "status": "published",
       "files": [
         "index.html"
       ],
-      "updatedAt": "2026-12-07T21:41:15.216Z"
+      "updatedAt": "2026-12-07T21:41:15.216Z",
+      "portfolioCard": {
+        "enabled": true,
+        "type": "Trading intelligence · Web application",
+        "status": "Live",
+        "description": "An independent trading intelligence web application, published as a standalone project within the Sabbir Portfolio ecosystem.",
+        "highlights": [
+          "Independent project website",
+          "Dedicated project URL",
+          "Managed through the Universal Project Manager"
+        ],
+        "link": "/hypesignal-intelligence/",
+        "label": "View project",
+        "featured": false,
+        "image": ""
+      }
     }
   ]
 }
