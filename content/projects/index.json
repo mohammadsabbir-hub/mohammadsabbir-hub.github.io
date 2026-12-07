@@ -2,27 +2,28 @@
   "projects": [
     {
       "slug": "hypesignal-intelligence",
-      "title": "HypeSIGNAL Intelligence",
-      "description": "An independent trading intelligence web application, published as a standalone project within the Sabbir Portfolio ecosystem.",
+      "title": "HypeSIGNAL INTELLIGENCE",
+      "description": "HypeSIGNAL Intelligence is a client-side JavaScript engine that reads live candlesticks directly from rendered <canvas> pixels, maps intact swing levels, and executes 1-minute Support/Resistance fades with strict risk guardrails—no backend, no private APIs, and no desktop required.",
       "status": "published",
       "files": [
         "index.html"
       ],
-      "updatedAt": "2026-12-07T21:41:15.216Z",
+      "updatedAt": "2026-12-07T23:21:52.701Z",
       "portfolioCard": {
         "enabled": true,
-        "type": "Trading intelligence · Web application",
+        "type": "Trading Automation for Mobile Browsers",
         "status": "Live",
-        "description": "An independent trading intelligence web application, published as a standalone project within the Sabbir Portfolio ecosystem.",
+        "description": "HypeSIGNAL Intelligence is a client-side JavaScript engine that reads live candlesticks directly from rendered <canvas> pixels, maps intact swing levels, and executes 1-minute Support/Resistance fades with strict risk guardrails—no backend, no private APIs, and no desktop required.",
         "highlights": [
-          "Independent project website",
-          "Dedicated project URL",
-          "Managed through the Universal Project Manager"
+          "100% Client-Side Mobile Execution",
+          "Touch-Native Floating Overlay",
+          "Small-Screen Marker Protection",
+          "Battery-Friendly Canvas Scanning"
         ],
         "link": "/hypesignal-intelligence/",
         "label": "View project",
         "featured": false,
-        "image": ""
+        "image": "https://ibb.co.com/8nbYp9ZY"
       }
     }
   ]
