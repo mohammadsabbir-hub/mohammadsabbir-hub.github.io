@@ -35,3 +35,10 @@
         z-index: 1001;
     }
 }
+
+/* Responsive hardening: preserve the existing visual system while preventing
+   overflow and improving touch/layout behavior across intermediate widths. */
+html{width:100%;max-width:100%;overflow-x:clip}body{width:100%;max-width:100%;overflow-x:clip}img,video,svg,canvas,iframe{max-width:100%}pre,code{max-width:100%;overflow-x:auto}button,a{touch-action:manipulation}input,textarea,select{max-width:100%;min-width:0}
+@media (min-width:681px) and (max-width:1024px){.wrap{width:min( calc(100% - 64px), var(--max))}.hero{grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:28px;min-height:560px}.hero h1{font-size:clamp(42px,6vw,66px)}.orbital{width:min(31vw,320px);height:min(31vw,320px)}.portrait-shell{width:min(22vw,235px)}.service-grid,.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{gap:22px}.site-header{padding-inline:24px}.main-nav{gap:clamp(10px,1.6vw,18px)}}
+@media (max-width:680px){.wrap{width:calc(100% - 36px);max-width:100%}.site-header{padding-inline:18px}.hero,.about-grid,.contact-panel,.experience-card{min-width:0}.hero-copy-col,.hero-visual,.about-grid>*,.contact-panel>*{min-width:0}.hero h1{font-size:clamp(40px,12vw,64px);overflow-wrap:anywhere}.hero-actions{display:flex;flex-wrap:wrap;gap:10px}.hero-actions .button{max-width:100%;justify-content:center}.hero-visual{width:100%;overflow:hidden}.orbital{width:min(78vw,300px);height:min(78vw,300px)}.portrait-caption{max-width:calc(100% - 30px)}.section-head h2{overflow-wrap:anywhere}.service-card,.project-card,.education-item,.contact-panel{min-width:0}.project-card img,.service-card img{width:100%;height:auto;object-fit:cover}.site-footer{gap:12px}.site-footer>*{max-width:100%;overflow-wrap:anywhere}}
+@media (max-width:360px){.wrap{width:calc(100% - 28px)}.site-header{padding-inline:14px}.brand-word{font-size:8px}.hero h1{font-size:clamp(36px,11.5vw,46px)}.hero-meta{gap:10px;font-size:9px}.orbital{width:250px;height:250px}.portrait-shell{width:190px}.section{padding-block:62px}.section-head h2{font-size:30px}.contact-panel{padding:24px 18px}}

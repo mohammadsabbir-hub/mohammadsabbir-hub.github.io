@@ -7,3 +7,22 @@
 - Removed Cloudflare-only `_headers` and `_redirects` files.
 - Updated public project/service/skill labels to remove Cloudflare deployment references.
 - Kept the existing portfolio theme, assets, CMS editor, content schema, and GitHub API publishing flow.
+
+## December 2026 — Universal Project Manager + Responsive hardening
+
+- Added `content/projects/index.json` as the manifest for independently designed project websites.
+- Project Manager accepts ZIP archives, multi-file uploads, and complete folder uploads. ZIP extraction is handled in-browser (stored/deflate ZIP; ZIP64/encrypted archives are not supported).
+- Project source files are kept in IndexedDB drafts and published under `projects/<slug>/`; the build creates a full-viewport `/<slug>/` route shell that loads the independent project in a sandboxed iframe.
+- Added project preview, visual element editing (text leaf nodes, media source, alt text, links, inline styles, duplicate, reorder and delete), advanced source editing, adding files, replacing a project folder, unpublishing, and deleting projects.
+- Added independent project URLs to the sitemap. Draft/unpublished projects are excluded from the public build.
+- Strengthened portfolio and CMS responsive rules for small phones, standard phones, tablets, laptops and desktop widths while retaining the existing dark/lime theme.
+- Publishing still uses the existing GitHub Contents/Tree/Commit flow and GitHub Actions Pages deployment; no Cloudflare runtime or paid server was introduced.
+
+Operational notes:
+- A project must contain a root `index.html`.
+- ZIP64, encrypted ZIPs, and ZIP compression methods other than stored/deflate are not supported; folder upload is the fallback.
+- ZIP upload is limited to 150 MB per project in the browser importer. Very large projects or projects with thousands of files may exceed GitHub API practical limits.
+- Visual preview/editing is available for projects already published at their project URL. New projects can be edited immediately in Advanced Source mode and previewed after first publish.
+- The visual editor previews HTML/CSS with project scripts disabled, edits the selected page DOM and saves it back to `index.html`; complex app state and script-generated DOM should be reviewed in Advanced Source mode before publishing.
+- Live project JavaScript runs in an opaque-origin sandbox without `allow-same-origin`, preventing it from reading the parent portfolio/CMS. As a security trade-off, APIs that require same-origin cookies or localStorage may not work inside uploaded projects.
+- Project source files are available under `/projects/<slug>/`; use relative asset paths rather than root-absolute paths such as `/assets/app.css` inside uploaded sites.

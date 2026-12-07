@@ -50,3 +50,13 @@ The generated static site is written to `dist/`. Do not manually edit generated 
 - Do not configure Cloudflare Pages as a deployment target.
 - Do not commit personal access tokens or other secrets.
 - Keep the custom domain configured on this repository only.
+
+## Universal Project Manager
+
+Open `admin/` and select **Universal projects**. You can import a complete website as a ZIP, select multiple files, or choose a project folder. Each upload must contain a root `index.html`; project files retain their directory structure.
+
+Published project URLs use `https://sabbir.dpdns.org/<project-slug>/`. Original files are stored under `projects/<project-slug>/` and the static build creates a full-screen route shell for each project. The project runs inside a sandboxed iframe so its JavaScript cannot read or manipulate the parent portfolio CMS. This isolation is intentional because arbitrary uploaded JavaScript served from the same domain would otherwise have same-origin access to the CMS.
+
+The Visual editor previews the HTML/CSS structure with scripts disabled, and supports selecting/editing leaf text, image/media URLs, alt text, links, inline styles, duplicating, reordering and deleting elements. Use Advanced Source mode for full HTML/CSS/JS editing and dynamic application behavior. Project file drafts are stored in browser IndexedDB until publishing.
+
+ZIP import supports ordinary stored/deflate ZIP files; encrypted ZIP and ZIP64 archives are not supported. If a ZIP cannot be unpacked, use the folder upload option. The browser import limit is 150 MB per project.
