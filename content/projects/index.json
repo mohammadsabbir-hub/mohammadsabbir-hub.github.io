@@ -1,3 +1,14 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "slug": "hypesignal-intelligence",
+      "title": "HypeSIGNAL Intelligence",
+      "description": "",
+      "status": "published",
+      "files": [
+        "index.html"
+      ],
+      "updatedAt": "2026-12-07T21:41:15.216Z"
+    }
+  ]
 }
