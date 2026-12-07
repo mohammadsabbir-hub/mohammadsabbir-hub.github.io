@@ -153,6 +153,22 @@
       "link": "https://getsiteview.netlify.app/",
       "label": "View project",
       "featured": true
+    },
+    {
+      "name": "HypeSIGNAL Intelligence",
+      "type": "Trading intelligence · Web application",
+      "status": "Live",
+      "description": "An independent trading intelligence web application, published as a standalone project within the Sabbir Portfolio ecosystem.",
+      "highlights": [
+        "Independent project website",
+        "Dedicated project URL",
+        "Managed through the Universal Project Manager"
+      ],
+      "link": "/hypesignal-intelligence/",
+      "label": "View project",
+      "featured": false,
+      "image": "",
+      "universalProjectSlug": "hypesignal-intelligence"
     }
   ],
   "skills": [
