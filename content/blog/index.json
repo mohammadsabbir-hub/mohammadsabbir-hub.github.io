@@ -1,0 +1,16 @@
+{
+  "articles": [
+    {
+      "id": "article-mxgqpm2w",
+      "title": "Building a Universal Portfolio Manager at Zero Cost",
+      "slug": "universal-portfolio-manager",
+      "description": "How I solved the problem of managing multiple independent project portfolios under a single personal domain.",
+      "category": "Technology",
+      "status": "draft",
+      "author": "Sabbir",
+      "coverImage": "/assets/blog/images/untitled-article-cover-1796857927595.jpg",
+      "createdAt": "2026-12-09T23:09:11.048Z",
+      "updatedAt": "2026-12-09T23:25:18.953Z"
+    }
+  ]
+}

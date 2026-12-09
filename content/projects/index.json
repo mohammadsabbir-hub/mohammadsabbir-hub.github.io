@@ -8,7 +8,6 @@
       "files": [
         "index.html"
       ],
-      "updatedAt": "2026-12-09T22:05:53.599Z",
       "portfolioCard": {
         "enabled": true,
         "type": "Trading Automation for Mobile Browsers",
@@ -24,7 +23,9 @@
         "label": "View project",
         "featured": false,
         "image": "/assets/project-media/hypesignal-thumbnail.jpg"
-      }
+      },
+      "recoveredFromPortfolioCard": true,
+      "updatedAt": "2026-12-09T22:05:53.599Z"
     }
   ]
 }

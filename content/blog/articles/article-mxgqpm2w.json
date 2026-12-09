@@ -1,0 +1,130 @@
+{
+  "id": "article-mxgqpm2w",
+  "title": "Building a Universal Portfolio Manager at Zero Cost",
+  "slug": "universal-portfolio-manager",
+  "description": "How I solved the problem of managing multiple independent project portfolios under a single personal domain.",
+  "category": "Technology",
+  "status": "draft",
+  "author": "Sabbir",
+  "coverImage": "/assets/blog/images/untitled-article-cover-1796857927595.jpg",
+  "createdAt": "2026-12-09T23:09:11.048Z",
+  "updatedAt": "2026-12-09T23:25:18.953Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "The Problem I Wanted to Solve",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Whenever I build a new personal project, I often need a dedicated portfolio website to showcase it.\nBut creating a new GitHub repository, managing another website, and maintaining a separate editing system every time becomes unnecessarily complicated."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wanted to avoid repeatedly creating repositories, configuring websites, and managing multiple CMS platforms just to showcase my projects.\nI wanted a different approach.\nA system where every project could have its own independent identity without requiring another domain or repository."
+    },
+    {
+      "type": "heading",
+      "text": "My Approach",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "I developed a Universal Portfolio Manager that allows me to upload, publish, edit, and manage independent project portfolios through a centralized CMS."
+    },
+    {
+      "type": "paragraph",
+      "text": "Each portfolio retains its own design, layout, content, and URL while remaining under my personal domain."
+    },
+    {
+      "type": "quote",
+      "text": "\"One domain. One CMS. Multiple independent portfolios.\"",
+      "caption": "",
+      "backgroundLight": "#eae8e0",
+      "textLight": "#34332e",
+      "backgroundDark": "#242820",
+      "textDark": "#e9ece5",
+      "radius": "28",
+      "align": "center",
+      "italic": true
+    },
+    {
+      "type": "paragraph",
+      "text": "This means I can build multiple independent portfolio websites without creating a completely separate infrastructure for every project."
+    },
+    {
+      "type": "heading",
+      "text": "How Does It Work?",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "The concept is simple.\n\nInstead of creating a new repository and setting up a new management system for every project, I use one existing ecosystem.\n\nThrough my CMS, I can manage multiple independent project portfolios from one centralized workspace."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Upload an independent project portfolio.",
+        "Assign a unique project name and URL slug.",
+        "Manage its content and configuration.",
+        "Preview the portfolio before publishing.",
+        "Publish it under my personal domain.",
+        "Edit or update it whenever necessary."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Each uploaded portfolio operates independently while sharing the same underlying infrastructure."
+    },
+    {
+      "type": "heading",
+      "text": "One Domain. Multiple Independent Portfolios.",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, my personal domain acts as the central platform.\nIndividual projects can have their own dedicated URLs under that domain.\nThis creates a unified ecosystem where different projects can maintain their own identity without requiring multiple domains or separate hosting environments."
+    },
+    {
+      "type": "callout",
+      "title": "Key takeaway",
+      "text": "One domain. One CMS. Multiple independent portfolios.",
+      "tone": "neutral",
+      "caption": ""
+    },
+    {
+      "type": "heading",
+      "text": "Why I Built It",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "The primary motivation was to solve a problem I personally experienced.\nEvery new project shouldn't require rebuilding the same infrastructure from scratch."
+    },
+    {
+      "type": "paragraph",
+      "text": "I wanted to spend more time building products and experimenting with ideas rather than repeatedly managing repositories, deployments, and separate editing systems.\nSo, instead of looking for another platform, I built a system that solves the problem within my existing portfolio ecosystem."
+    },
+    {
+      "type": "heading",
+      "text": "The Bigger Picture",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "This project represents my approach to building digital solutions.\n\nI believe technology should reduce repetitive work, simplify workflows, and make complicated processes easier to manage.\nWhat started as a personal solution has evolved into a reusable portfolio management ecosystem.\nAnd the best part?\n\nI built it using a zero-cost infrastructure approach."
+    },
+    {
+      "type": "quote",
+      "text": "\"Built with AI, powered by human thoughts.\"",
+      "caption": "Designed, developed, and managed by Sabbir.",
+      "backgroundLight": "#eae8e0",
+      "textLight": "#34332e",
+      "backgroundDark": "#242820",
+      "textDark": "#e9ece5",
+      "radius": "28",
+      "align": "left",
+      "italic": true
+    }
+  ]
+}
