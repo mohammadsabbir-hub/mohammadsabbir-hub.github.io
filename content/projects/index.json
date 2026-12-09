@@ -5,9 +5,7 @@
       "title": "HypeSIGNAL INTELLIGENCE",
       "description": "HypeSIGNAL Intelligence is a client-side JavaScript engine that reads live candlesticks directly from rendered <canvas> pixels, maps intact swing levels, and executes 1-minute Support/Resistance fades with strict risk guardrails—no backend, no private APIs, and no desktop required.",
       "status": "published",
-      "files": [
-        "index.html"
-      ],
+      "files": [],
       "portfolioCard": {
         "enabled": true,
         "type": "Trading Automation for Mobile Browsers",
@@ -24,8 +22,7 @@
         "featured": false,
         "image": "/assets/project-media/hypesignal-thumbnail.jpg"
       },
-      "recoveredFromPortfolioCard": true,
-      "updatedAt": "2026-12-09T22:05:53.599Z"
+      "recoveredFromPortfolioCard": true
     }
   ]
 }
