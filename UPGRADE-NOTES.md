@@ -37,3 +37,16 @@ Operational notes:
 - Accepted formats: JPG, PNG, WebP, GIF and AVIF. Maximum 8 MB per image.
 - Bumped CMS cache version to 3.4 and displayed version to 2.3.
 - Validation performed: JavaScript syntax check and production build. Device/browser GitHub publishing still requires live acceptance testing with a GitHub token that has Contents read/write permission.
+
+
+## December 2026 — Blog publishing integration + project registry recovery
+
+- Added a Blog Manager module inside the existing `/admin/` CMS; no separate repository or public hosting service is required.
+- Added a block-based article editor supporting headings, paragraphs, images with alt text/captions, YouTube/Vimeo/MP4 video embeds, quotes, lists, code and dividers.
+- Added article drafts, publication status, categories, cover images and article-specific static routes.
+- Added static generation for `/blog/`, `/blog/<slug>/` and `/blog/category/<category>/`, plus Article structured data, canonical URLs, sitemap entries and RSS feed.
+- Added reader light/dark switching with a persisted browser preference and responsive editorial typography.
+- Added a Blog link to the existing main navigation.
+- Fixed Universal Project Manager listing resilience: published portfolio cards carrying `universalProjectSlug` are reconciled with the project registry. This recovers existing projects such as HypeSIGNAL in the CMS list if the two content indexes become temporarily inconsistent. The original registry remains the source for project file editing and publishing.
+- Bumped CMS asset cache versions to 3.5 to avoid stale browser-cached admin scripts/styles.
+- Validation: JavaScript syntax checks, production build, HypeSIGNAL route output, sample article output, category archive, RSS feed and sitemap generation.
