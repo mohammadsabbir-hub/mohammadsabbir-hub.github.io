@@ -29,11 +29,6 @@
       "label": "Contact",
       "href": "#contact",
       "enabled": true
-    },
-    {
-      "label": "Blog",
-      "href": "/blog/",
-      "enabled": true
     }
   ],
   "footer": [
