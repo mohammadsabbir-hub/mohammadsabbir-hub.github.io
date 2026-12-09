@@ -26,6 +26,23 @@ function copyTree(source, destination) {
 }
 
 copyTree(root, output);
+// Public navigation guard: Blog is a first-class public destination.
+const publicNavigationPath = path.join(output, 'content', 'navigation.json');
+const publicNavigation = fs.existsSync(publicNavigationPath)
+  ? JSON.parse(fs.readFileSync(publicNavigationPath, 'utf8'))
+  : { header: [], footer: [], cta: {} };
+if (!Array.isArray(publicNavigation.header)) publicNavigation.header = [];
+const blogNavigationItem = publicNavigation.header.find(item =>
+  String(item?.label || '').trim().toLowerCase() === 'blog' ||
+  String(item?.href || '').replace(/\/+$/, '').toLowerCase() === '/blog'
+);
+if (blogNavigationItem) {
+  Object.assign(blogNavigationItem, { label: 'Blog', href: '/blog/', enabled: true });
+} else {
+  publicNavigation.header.push({ label: 'Blog', href: '/blog/', enabled: true });
+}
+fs.writeFileSync(publicNavigationPath, JSON.stringify(publicNavigation, null, 2) + '\n');
+
 const homeFile = path.join(root, 'content', 'home.json');
 const home = JSON.parse(fs.readFileSync(homeFile, 'utf8'));
 if (!home.site?.name || !home.hero?.headline) throw new Error('Homepage is missing required profile or hero content.');
