@@ -50,3 +50,13 @@ Operational notes:
 - Fixed Universal Project Manager listing resilience: published portfolio cards carrying `universalProjectSlug` are reconciled with the project registry. This recovers existing projects such as HypeSIGNAL in the CMS list if the two content indexes become temporarily inconsistent. The original registry remains the source for project file editing and publishing.
 - Bumped CMS asset cache versions to 3.5 to avoid stale browser-cached admin scripts/styles.
 - Validation: JavaScript syntax checks, production build, HypeSIGNAL route output, sample article output, category archive, RSS feed and sitemap generation.
+
+
+## December 2026 — Editorial quote and callout blocks (v2.5)
+
+- Added a reusable Editorial Quote block with independently configurable Light/Dark background and text colors, corner radius, alignment, italic styling and optional attribution.
+- Added a reusable Callout / Key Takeaway block with Neutral, Information, Success and Warning tones, optional heading and caption.
+- Added block duplication in the article editor; quote and callout blocks can be inserted between any existing content blocks and reordered.
+- Added theme-aware static rendering for quote/callout blocks. User-supplied color values are restricted to six-digit hexadecimal colors; unsupported values fall back to safe defaults. The Blog Settings default reader theme is now respected on first visit, while a reader’s saved preference takes precedence.
+- Bumped CMS asset cache version to 3.6 so browsers fetch the updated editor.
+- Validation: JavaScript syntax checks, production build, sample article render test for quote/callout output and Light/Dark CSS selectors.
