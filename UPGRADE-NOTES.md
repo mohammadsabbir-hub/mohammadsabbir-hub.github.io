@@ -60,3 +60,10 @@ Operational notes:
 - Added theme-aware static rendering for quote/callout blocks. User-supplied color values are restricted to six-digit hexadecimal colors; unsupported values fall back to safe defaults. The Blog Settings default reader theme is now respected on first visit, while a reader’s saved preference takes precedence.
 - Bumped CMS asset cache version to 3.6 so browsers fetch the updated editor.
 - Validation: JavaScript syntax checks, production build, sample article render test for quote/callout output and Light/Dark CSS selectors.
+
+
+## December 2026 — Public Blog navigation visibility fix (v3.7)
+
+- Added a public-header navigation guard so Blog is always present at `/blog/`, even when an older CMS navigation payload or saved preview draft omits it.
+- Normalized `content/navigation.json` and the generated `dist/content/navigation.json` during every production build.
+- Preserved the existing portfolio navigation, styling, CTA, and mobile menu behavior.
