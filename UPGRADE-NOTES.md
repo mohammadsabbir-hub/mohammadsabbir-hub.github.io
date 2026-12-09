@@ -67,3 +67,13 @@ Operational notes:
 - Added a public-header navigation guard so Blog is always present at `/blog/`, even when an older CMS navigation payload or saved preview draft omits it.
 - Normalized `content/navigation.json` and the generated `dist/content/navigation.json` during every production build.
 - Preserved the existing portfolio navigation, styling, CTA, and mobile menu behavior.
+
+
+## December 2026 — Blog publishing workflow fix (v3.8)
+
+- Added an explicit “Mark this article as Published” action in the article editor.
+- Added a “Publish” action for each draft in the Blog Manager article list.
+- Clarified the status choices: Draft is not public; Published is included in the public Blog build.
+- Preserved `blogArticles` and `blogSettings` in the browser draft after a successful GitHub publish.
+- The site-wide “Publish to website” action still performs the GitHub commit and triggers the existing Pages workflow; marking an article Published is a separate intentional step.
+- Updated the visible CMS version label to 2.6 so the deployed publishing fix is identifiable.
