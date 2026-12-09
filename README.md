@@ -60,3 +60,8 @@ Published project URLs use `https://sabbir.dpdns.org/<project-slug>/`. Original 
 The Visual editor previews the HTML/CSS structure with scripts disabled, and supports selecting/editing leaf text, image/media URLs, alt text, links, inline styles, duplicating, reordering and deleting elements. Use Advanced Source mode for full HTML/CSS/JS editing and dynamic application behavior. Project file drafts are stored in browser IndexedDB until publishing.
 
 ZIP import supports ordinary stored/deflate ZIP files; encrypted ZIP and ZIP64 archives are not supported. If a ZIP cannot be unpacked, use the folder upload option. The browser import limit is 150 MB per project.
+
+
+## Blog publishing
+
+Open `/admin/` and select **Blog manager**. Create an article, add content blocks in reading order, save it as a draft, then set its status to Published and use the existing GitHub publishing workflow. The build generates `/blog/`, individual article pages, category archives, an RSS feed and sitemap entries. Images are stored under `assets/blog/images/`. Large videos should use YouTube or Vimeo embeds; MP4 links are also supported.
