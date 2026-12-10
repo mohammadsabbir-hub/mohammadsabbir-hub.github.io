@@ -6,11 +6,12 @@
       "slug": "universal-portfolio-manager",
       "description": "How I solved the problem of managing multiple independent project portfolios under a single personal domain.",
       "category": "Technology",
-      "status": "draft",
+      "status": "published",
       "author": "Sabbir",
       "coverImage": "/assets/blog/images/untitled-article-cover-1796857927595.jpg",
       "createdAt": "2026-12-09T23:09:11.048Z",
-      "updatedAt": "2026-12-09T23:47:42.849Z"
+      "updatedAt": "2026-12-10T00:41:25.659Z",
+      "publishedAt": "2026-12-10T00:41:03.427Z"
     }
   ]
 }
