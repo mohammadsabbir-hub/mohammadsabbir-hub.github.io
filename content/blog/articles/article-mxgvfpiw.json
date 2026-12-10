@@ -1,0 +1,56 @@
+{
+  "id": "article-mxgvfpiw",
+  "title": "I Created This AI Video on Android. Now Imagine What Comes Next.",
+  "slug": "ai-video-creation-android-future",
+  "description": "Discover how AI is making video creation possible right from an Android phone — and why the next step could be a much more automated experience.",
+  "category": "Technology",
+  "status": "published",
+  "author": "Sabbir",
+  "coverImage": "/assets/blog/images/untitled-article-cover-1796865757009.jpg",
+  "createdAt": "2026-12-10T01:21:27.032Z",
+  "updatedAt": "2026-12-10T01:31:15.900Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "What if creating a professional-looking explainer video didn't require a computer, expensive software, or hours of manual editing?\n\nI wanted to explore that possibility.\n\nThe video below is a demonstration of a project I'm building, created using AI tools on an Android device. It's a small example of how far mobile-based content creation has come — and how much more potential there is to unlock."
+    },
+    {
+      "type": "heading",
+      "text": "The interesting part isn't just the video. It's what comes next.",
+      "level": "3"
+    },
+    {
+      "type": "video",
+      "url": "https://www.facebook.com/reel/1162929426098465",
+      "caption": "Produced by A.I"
+    },
+    {
+      "type": "heading",
+      "text": "From AI-Assisted to AI-Automated",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Today, AI can help turn ideas into visual stories, explain concepts, and make digital content more engaging. But there's still room to make the entire process simpler.\n\nImagine an app where you provide an idea, and AI takes care of much more of the creative process — from shaping the concept to generating a polished, engaging video.\n\nLess manual work. Fewer complicated steps. More room to focus on the idea itself."
+    },
+    {
+      "type": "heading",
+      "text": "Something More Is on the Way",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "I'm planning to build an app that takes this concept further, with a focus on automated AI video creation and more advanced visual experiences.\n\nThe goal is to make video creation easier, smarter, and more accessible — starting with the possibilities of mobile technology.\nThis is still a vision I'm working toward, and there's a lot to explore before it becomes reality.\n\nFor now, here's a glimpse of what's possible with the tools we already have."
+    },
+    {
+      "type": "heading",
+      "text": "The future of video creation might be closer to your phone than you think.",
+      "level": "2"
+    },
+    {
+      "type": "paragraph",
+      "text": "What would you create if AI could turn your ideas into videos automatically?"
+    }
+  ],
+  "publishedAt": "2026-12-10T01:31:03.211Z"
+}

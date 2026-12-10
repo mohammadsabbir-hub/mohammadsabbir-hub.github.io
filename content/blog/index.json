@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": "article-mxgvfpiw",
+      "title": "I Created This AI Video on Android. Now Imagine What Comes Next.",
+      "slug": "ai-video-creation-android-future",
+      "description": "Discover how AI is making video creation possible right from an Android phone — and why the next step could be a much more automated experience.",
+      "category": "Technology",
+      "status": "published",
+      "author": "Sabbir",
+      "coverImage": "/assets/blog/images/untitled-article-cover-1796865757009.jpg",
+      "createdAt": "2026-12-10T01:21:27.032Z",
+      "updatedAt": "2026-12-10T01:31:15.900Z",
+      "publishedAt": "2026-12-10T01:31:03.211Z"
+    },
+    {
       "id": "article-mxgqpm2w",
       "title": "Building a Universal Portfolio Manager at Zero Cost",
       "slug": "universal-portfolio-manager",
