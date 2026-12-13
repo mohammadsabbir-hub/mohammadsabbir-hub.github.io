@@ -1,0 +1,18 @@
+{
+  "id": "article-mxlcsjc0",
+  "title": "How I Created a 1-Minute AI Video Using Only Free AI Tools",
+  "slug": "untitled-article",
+  "description": "From an idea to a complete promotional video — my experience of combining multiple AI tools into one creative production workflow.",
+  "category": "AI",
+  "status": "draft",
+  "author": "Sabbir",
+  "coverImage": "/assets/blog/images/untitled-article-cover-1797136804977.jpg",
+  "createdAt": "2026-12-13T04:38:23.712Z",
+  "updatedAt": "2026-12-13T04:40:04.982Z",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Start writing your article here."
+    }
+  ]
+}

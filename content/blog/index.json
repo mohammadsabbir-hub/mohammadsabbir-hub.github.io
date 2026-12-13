@@ -1,6 +1,18 @@
 {
   "articles": [
     {
+      "id": "article-mxlcsjc0",
+      "title": "How I Created a 1-Minute AI Video Using Only Free AI Tools",
+      "slug": "untitled-article",
+      "description": "From an idea to a complete promotional video — my experience of combining multiple AI tools into one creative production workflow.",
+      "category": "AI",
+      "status": "draft",
+      "author": "Sabbir",
+      "coverImage": "/assets/blog/images/untitled-article-cover-1797136804977.jpg",
+      "createdAt": "2026-12-13T04:38:23.712Z",
+      "updatedAt": "2026-12-13T04:40:04.982Z"
+    },
+    {
       "id": "article-mxgvfpiw",
       "title": "I Created This AI Video on Android. Now Imagine What Comes Next.",
       "slug": "ai-video-creation-android-future",
@@ -10,7 +22,7 @@
       "author": "Sabbir",
       "coverImage": "/assets/blog/images/untitled-article-cover-1796865757009.jpg",
       "createdAt": "2026-12-10T01:21:27.032Z",
-      "updatedAt": "2026-12-10T19:07:55.964Z",
+      "updatedAt": "2026-12-13T14:57:50.978Z",
       "publishedAt": "2026-12-10T01:31:03.211Z"
     },
     {
