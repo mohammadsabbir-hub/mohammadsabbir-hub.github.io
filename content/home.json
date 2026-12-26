@@ -170,6 +170,21 @@
       "featured": false,
       "image": "/assets/project-media/hypesignal-thumbnail.jpg",
       "universalProjectSlug": "hypesignal"
+    },
+    {
+      "name": "BubbleCUT AI Reel STUDIO",
+      "type": "WEB APPLICATION · CREATIVE TECHNOLOGY",
+      "status": "LIVE",
+      "description": "A customizable chat-based video creation studio for turning scripted conversations into social-media-ready vertical videos.",
+      "highlights": [
+        "Chat Rendering",
+        "Video Export",
+        "Customs Themes",
+        "Sound Sfx"
+      ],
+      "link": "https://bubble-cut.netlify.app/",
+      "label": "View project",
+      "featured": true
     }
   ],
   "skills": [
