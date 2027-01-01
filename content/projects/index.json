@@ -5,9 +5,7 @@
       "title": "HypeSIGNAL INTELLIGENCE",
       "description": "HypeSIGNAL Intelligence is a client-side JavaScript engine that reads live candlesticks directly from rendered <canvas> pixels, maps intact swing levels, and executes 1-minute Support/Resistance fades with strict risk guardrails—no backend, no private APIs, and no desktop required.",
       "status": "published",
-      "files": [
-        "index.html"
-      ],
+      "files": [],
       "portfolioCard": {
         "enabled": true,
         "type": "Trading Automation for Mobile Browsers",
@@ -24,8 +22,48 @@
         "featured": false,
         "image": "/assets/project-media/hypesignal-thumbnail.jpg"
       },
-      "recoveredFromPortfolioCard": true,
-      "updatedAt": "2026-12-10T00:39:13.519Z"
+      "recoveredFromPortfolioCard": true
+    },
+    {
+      "slug": "porichoy",
+      "title": "Porichoy",
+      "description": "Porichoy — Portfolio Studio lets users build and preview a personal portfolio website in real time before purchasing.",
+      "status": "published",
+      "files": [
+        ".gitignore",
+        "README.md",
+        "UPLOAD-CHECKLIST.md",
+        "docs/ARCHITECTURE.md",
+        "docs/PRODUCTION-DEPLOYMENT.md",
+        "index.html",
+        "package.json",
+        "src/App.tsx",
+        "src/components/PortfolioPreview.tsx",
+        "src/lib/storage.ts",
+        "src/lib/types.ts",
+        "src/main.tsx",
+        "src/styles/global.css",
+        "tsconfig.app.json",
+        "tsconfig.json",
+        "vite.config.ts",
+        "worker/README.md"
+      ],
+      "updatedAt": "2027-01-01T22:47:25.960Z",
+      "portfolioCard": {
+        "enabled": true,
+        "type": "Client-side web application",
+        "status": "Live",
+        "description": "Porichoy — Portfolio Studio lets users build and preview a personal portfolio website in real time before purchasing.",
+        "highlights": [
+          "Built with React 18, TypeScript, Vite, Framer Motion, and Lucide icons.",
+          "Four switchable portfolio themes: Neon Dev, Cinematic, Bento, and Editorial.",
+          "Real-time Live Studio editor with instant updates for bio, images, accent color, skills, and projects"
+        ],
+        "link": "/porichoy/",
+        "label": "View project",
+        "featured": false,
+        "image": "/assets/project-media/porichoy-thumbnail.jpg"
+      }
     }
   ]
 }

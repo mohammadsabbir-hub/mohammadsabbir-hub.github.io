@@ -185,6 +185,22 @@
       "link": "https://bubble-cut.netlify.app/",
       "label": "View project",
       "featured": true
+    },
+    {
+      "name": "Porichoy",
+      "type": "Client-side web application",
+      "status": "Live",
+      "description": "Porichoy — Portfolio Studio lets users build and preview a personal portfolio website in real time before purchasing.",
+      "highlights": [
+        "Built with React 18, TypeScript, Vite, Framer Motion, and Lucide icons.",
+        "Four switchable portfolio themes: Neon Dev, Cinematic, Bento, and Editorial.",
+        "Real-time Live Studio editor with instant updates for bio, images, accent color, skills, and projects"
+      ],
+      "link": "/porichoy/",
+      "label": "View project",
+      "featured": false,
+      "image": "/assets/project-media/porichoy-thumbnail.jpg",
+      "universalProjectSlug": "porichoy"
     }
   ],
   "skills": [
